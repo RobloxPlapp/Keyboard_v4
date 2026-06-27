@@ -1,0 +1,6 @@
+[submodule "pcb_v4/MX_Alps_Hybrid.pretty"]
+	path = pcb_v4/MX_Alps_Hybrid.pretty
+	url = https://github.com/ai03-2725/MX_Alps_Hybrid.pretty
+[submodule "pcb_v4/random-keyboard-parts.pretty"]
+	path = pcb_v4/random-keyboard-parts.pretty
+	url = https://github.com/ai03-2725/random-keyboard-parts.pretty
